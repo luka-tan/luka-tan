@@ -30,7 +30,8 @@ Shipping apps people actually use, and joining a tech company for an internship.
 
 ## A bit about me
 
--Into philosophy, particularly freedom, happiness and human nature.
--Reading and calisthenics.
--Currently learning to draw.
--Curious about entrepreneurship and how things are built.
+- Into philosophy, particularly freedom, happiness and human nature.  
+- Reading and calisthenics.  
+- Tinkering with Linux and customizing my workspace.  
+- Currently learning to draw.  
+- Curious about entrepreneurship and how things are built.
